@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <p align="center">
   <img src="assets/banner.png" alt="Anuvad banner" width="80%"/>
 </p>
@@ -27,7 +26,7 @@
 
 Anuvad translates technical engineering content from English into Marathi and Hindi (with support for Tamil, Bengali, Telugu, Gujarati, and Kannada). It's built for engineering documentation, technical manuals, educational coursework, and CAD/manufacturing content — domains where generic translators often lose precision.
 
-**Try the live demo:** [huggingface.co/spaces/Priyerolkar/anuvad](https://huggingface.co/spaces/Priyerolkar/anuvad) *(replace with your URL after deployment)*
+**Try the live demo:** [huggingface.co/spaces/Priyerolkar/anuvad](https://huggingface.co/spaces/Priyerolkar/anuvad)
 
 ##  The problem
 
@@ -80,7 +79,7 @@ Evaluated on a hand-curated set of **20 engineering sentences** drawn from NPTEL
 **Requirements:** Python 3.10+, ~2 GB free disk for model download.
 
 ```bash
-git clone https://github.com/Priyerolkar/Anuvad.git
+git clone https://github.com/PriyankaYerolkar/Anuvad.git
 cd Anuvad
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -116,7 +115,7 @@ python -m evaluation.evaluate --target marathi   # One language
 python -m evaluation.evaluate --limit 5          # Quick test on first 5 rows
 ```
 
-Results are written to `evaluation/results.md`. Paste the table into the README's Results section.
+Results are written to `evaluation/results.md`. Paste the table into the README Results section.
 
 ##  Repo structure
 
@@ -144,7 +143,7 @@ anuvad/
 - [x] FastAPI service + Streamlit UI
 - [x] Engineering test set (n=20) + sacreBLEU evaluation
 - [x] Pure-Python preprocessing (no native dependencies)
-- [ ] Deploy to Hugging Face Spaces
+- [x] Deploy to Hugging Face Spaces
 - [ ] Expand test set to 200 sentences across 5 engineering subdomains
 - [ ] Glossary-aware translation (preserve technical terms)
 - [ ] Document upload (PDF → translated PDF)
@@ -156,7 +155,7 @@ anuvad/
 **Priyanka Yerolkar** — Mechanical & Automotive engineer building AI for industrial problems.
 B.E. Mechanical · M.E. Automotive Engineering · Published research on deep drawing forming parameters (IJAuERD, 2020).
 
-[LinkedIn](https://linkedin.com/in/priyankayerolkar) · [GitHub](https://github.com/Priyerolkar)
+[LinkedIn](https://linkedin.com/in/priyankayerolkar) · [GitHub](https://github.com/PriyankaYerolkar)
 
 ##  Acknowledgements
 
@@ -166,26 +165,3 @@ B.E. Mechanical · M.E. Automotive Engineering · Published research on deep dra
 ##  License
 
 MIT — see [LICENSE](LICENSE).
-=======
-﻿---
-title: Anuvad
-emoji: 🌐
-colorFrom: indigo
-colorTo: green
-sdk: streamlit
-sdk_version: 1.32.0
-app_file: app.py
-python_version: "3.10"
-pinned: true
-license: mit
-short_description: Engineering content translator — English to Marathi & Hindi
----
-
-# Anuvad
-
-Engineering content translator — English ⇄ Marathi & Hindi.
-Built with IndicTrans2 (AI4Bharat).
-
-See the [GitHub repo](https://github.com/Priyerolkar/Anuvad) for full documentation,
-evaluation results, and source code.
->>>>>>> f96f7d2dcb8a36842b7d0210887efca96321ec8c
